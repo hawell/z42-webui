@@ -40,7 +40,7 @@
                 md="4"
               >
                 <v-text-field
-                  v-model="slotProps.item.priority"
+                  v-model.number="slotProps.item.priority"
                   label="priority"
                   :rules="[onlyNumber(), min(0), max(65535)]"
                 />
@@ -51,7 +51,7 @@
                 md="4"
               >
                 <v-text-field
-                  v-model="slotProps.item.weight"
+                  v-model.number="slotProps.item.weight"
                   label="weight"
                   :rules="[onlyNumber(), min(0), max(65535)]"
                 />
@@ -62,7 +62,7 @@
                 md="4"
               >
                 <v-text-field
-                  v-model="slotProps.item.port"
+                  v-model.number="slotProps.item.port"
                   label="port"
                   :rules="[onlyNumber(), min(0), max(65535)]"
                 />
